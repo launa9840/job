@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobNepal - Find Your Dream Job in Nepal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#10b981',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    
+        <!-- Navigation Header -->
+     <div id="nav"></div>
+    <div id="desktop_nav"></div>
+    <div id="action_buttons"></div>
+    <div id="mobile_m_button"></div>    
+    <div id="mobile_menu"></div>        
+    <div id="hero"></div>    
+    <div id="stats"></div>
+    <div id="job_categories"></div>
+     <div id="featured"></div>
+     <div id="top_companies"></div>
+     <div id="cta"></div>
+    <div id="footer"></div>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Heart/Save Job Toggle
+        document.querySelectorAll('.fa-heart').forEach(heart => {
+            heart.parentElement.addEventListener('click', function(e) {
+                e.stopPropagation();
+                heart.classList.toggle('far');
+                heart.classList.toggle('fas');
+            });
+        });
+    </script>
+</body>
+</html>>
+                        <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded">Social Media</span>
+                        <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded">Analytics</span>
+                    </div>
+
+                    <button class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition font-medium">
+                        Apply Now
+                    </button>
+                </div>
+
+                <!-- Job Card 3 -->
+                <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg transition cursor-pointer">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-building text-purple-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">UI/UX Designer</h3>
+                                <p class="text-sm text-gray-500">Design Studio Nepal</p>
+                            </div>
+                        </div>
+                        <button class="text-red-500 hover:text-red-600 transition">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-medium rounded-full">Part Time</span>
+                        <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs font-medium rounded-full">Contract</span>
+                    </div>
+
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-map-marker-alt w-5"></i>
+                            <span>Pokhara, Nepal</span>
+                        </div>
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-wallet w-5"></i>
+                            <span>NPR 50,000 - 75,000 / month</span>
+                        </div>
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-clock w-5"></i>
+                            <span>Posted 3 days ago</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded">Figma</span>
+                        <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded">Adobe XD</span>
+                        <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded">Sketch</span>
+                    </div>
+
+                    <button class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition font-medium">
+                        Apply Now
+                    </button>
+                </div>
+
+                <!-- Job Card 4 -->
+                <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg transition cursor-pointer">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-building text-orange-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Accountant</h3>
+                                <p class="text-sm text-gray-500">FinanceNepal Group</p>
+                            </div>
+                        </div>
+                        <button class="text-gray-400 hover:text-red-500 transition">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 bg-green-100 text-green-700 text-xs font-medium rounded-full">Full Time</span>
+                    </div>
+
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-map-marker-alt w-5"></i>
+                            <span>Butwal, Nepal</span>
+                        </div>
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-wallet w-5"></i>
+                            <span>NPR 40,000 - 60,000 / month</span>
+                        </div>
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-clock w-5"></i>
+                            <span>Posted 5 days ago</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded">Tally</span>
+                        <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded">Excel</span>
+                        <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded">QuickBooks</span>
+                    </div>
+
+                    <button class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition font-medium">
+                        Apply Now
+                    </button>
+                </div>
+
+                <!-- Job Card 5 -->
+                <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg transition cursor-pointer">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-building text-red-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">HR Manager</h3>
+                                <p class="text-sm text-gray-500">HimalayaCorp Ltd</p>
+                            </div>
+                        </div>
+                        <button class="text-gray-400 hover:text-red-500 transition">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 bg-green-100 text-green-700 text-xs font-medium rounded-full">Full Time</span>
+                        <span class="px-3 py-1 bg-yellow-100 text-yellow-700 text-xs font-medium rounded-full">Senior Level</span>
+                    </div>
+
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-map-marker-alt w-5"></i>
+                            <span>Biratnagar, Nepal</span>
+                        </div>
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-wallet w-5"></i>
+                            <span>NPR 70,000 - 100,000 / month</span>
+                        </div>
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-clock w-5"></i>
+                            <span>Posted 1 week ago</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded">Recruitment</span>
+                        <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded">Leadership</span>
+                        <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded">Training</span>
+                    </div>
+
+                    <button class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition font-medium">
+                        Apply Now
+                    </button>
+                </div>
+
+                <!-- Job Card 6 -->
+                <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg transition cursor-pointer">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-building text-indigo-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Content Writer</h3>
+                                <p class="text-sm text-gray-500">MediaNepal Digital</p>
+                            </div>
+                        </div>
+                        <button class="text-red-500 hover:text-red-600 transition">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-medium rounded-full">Remote</span>
+                        <span class="px-3 py-1 bg-green-100 text-green-700 text-xs font-medium rounded-full">Full Time</span>
+                    </div>
+
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-map-marker-alt w-5"></i>
+                            <span>Remote / Anywhere</span>
+                        </div>
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-wallet w-5"></i>
+                            <span>NPR 35,000 - 55,000 / month</span>
+                        </div>
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-clock w-5"></i>
+                            <span>Posted 4 days ago</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded">SEO</span

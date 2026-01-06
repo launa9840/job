@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobNepal - Find Your Dream Job in Nepal</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#10b981',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-gray-50">
+
+    <!-- Dynamic Components -->
+    <div id="nav"></div>       
+    <div id="hero"></div>    
+    <div id="stats"></div>
+    <div id="job_categories"></div>
+    <div id="featured"></div>
+    <div id="top_companies"></div>
+    <div id="cta"></div>
+    <div id="footer"></div>
+
+    <!-- Load Components -->
+    <script src="assets/js/components-loader.js"></script>
+
+    <!-- JavaScript -->
+    <script>
+document.addEventListener('DOMContentLoaded', () => {
+
+    /* =========================
+       MOBILE MENU TOGGLE
+    ========================== */
+    document.addEventListener('click', (e) => {
+        const menuBtn = e.target.closest('#mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        if (menuBtn && mobileMenu) {
+            mobileMenu.classList.toggle('hidden');
+        }
+    });
+
+
+    /* =========================
+       SMOOTH SCROLL
+    ========================== */
+    document.addEventListener('click', (e) => {
+        const link = e.target.closest('a[href^="#"]');
+        if (!link) return;
+
+        const targetId = link.getAttribute('href');
+        if (targetId === '#') return;
+
+        const target = document.querySelector(targetId);
+        if (!target) return;
+
+        e.preventDefault();
+        target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+        });
+
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (mobileMenu) mobileMenu.classList.add('hidden');
+    });
+
+
+    /* =========================
+       HEART / SAVE JOB TOGGLE
+    ========================== */
+    document.addEventListener('click', (e) => {
+        const heartBtn = e.target.closest('.fa-heart');
+        if (!heartBtn) return;
+
+        e.preventDefault();
+        e.stopPropagation();
+
+        heartBtn.classList.toggle('far');
+        heartBtn.classList.toggle('fas');
+        heartBtn.classList.toggle('text-red-500');
+    });
+
+});
+// Job Search Form Submission
+document.getElementById('jobSearchForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const keyword = document.getElementById('keyword').value.trim();
+    const location = document.getElementById('location').value.trim();
+
+    if (!keyword && !location) {
+        alert('Please enter a job title or location');
+        return;
+    }
+
+    // Example result action
+    console.log('Searching jobs for:', keyword, location);
+
+    // TEMP behavior (replace later with real search)
+    window.location.href = `jobs.html?keyword=${encodeURIComponent(keyword)}&location=${encodeURIComponent(location)}`;
+});
+
+</script>
+</body>
+</html>
